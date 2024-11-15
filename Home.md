@@ -5,5 +5,7 @@ ColorSorter je projekat koji se sastoji od senzora koji prepoznaje boje, motora 
 
 ## Izvodjaci projekta
 Ana Vulin
+
 Adnjela Savicic
+
 Luka Zeljko
