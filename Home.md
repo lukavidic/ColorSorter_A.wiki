@@ -1,9 +1,10 @@
-Dobro dosli na wiki stranicu projekta iz predmeta Mikrokontrolerski sistemi! Na ovoj stranici mozete pronaci svu potrebnu dokumentaciju za projekat.
+Dobro došli na Wiki stranicu projekta iz predmeta Mikrokontrolerski sistemi! Na ovoj stranici možete pronaći svu potrebnu dokumentaciju za projekat.
 
-## ColorSorter
-ColorSorter je projekat koji se sastoji od senzora koji prepoznaje boje, motora koji razvrstava plocice po bojama i drugih komponenata koji omogucuju taj rad i upravljanje uredjajem.
+# ColorSorter
+_ColorSorter_ je projekat koji se sastoji od senzora koji prepoznaje boje, motora koji razvrstava pločice po bojama i drugih komponenata koji omogućuju taj rad i upravljanje uređajem. Ideja je da uređaj omogući brzo i precizno razvrstavanje pločica po bojama.
 
-## Izvodjaci projekta
+
+## Izvođači projekta
 * Ana Vulin
-* Adnjela Savicic
+* Andjela Savicic
 * Luka Zeljko
