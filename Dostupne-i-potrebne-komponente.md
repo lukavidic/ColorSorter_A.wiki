@@ -20,46 +20,10 @@ Njegov radni napon je 4.8V do 6V. Pruža rotaciju od 0 do 180 stepeni i u tom op
 
 <img src="https://i.pinimg.com/originals/1d/a3/98/1da3982a76b71e15eb31d6390f053082.png" width="350" alt="Slika pwm signala nije dostupna">
 
-
-
-Sadrži mali DC motor koji je preko zupčanika spojen na izlaznu osovinu. Izlazna osovina pokreće servo ruku i takođe je povezana sa potenciometrom.
-
-<img src="https://github.com/user-attachments/assets/b4141036-9ff2-4c9f-99c3-c73c1da0def6" alt="Screenshot" width="350" />
-
-Potenciometar daje povratnu informaciju o položaju servo kontrolnoj jedinici gdje se trenutna pozicija motora upoređuje sa ciljnom pozicijom. U skladu s greškom, kontrolna jedinica ispravlja stvarni položaj motora kako bi odgovarao ciljnoj poziciji.
-
-
-### Specifikacije
-* Težina: 9 g                         
-* Dimenzija: 22,2 x 11,8 x 31 mm 
-* Obrtni moment: 1,8 kgf·cm
-* Radna brzina: 0,1 s/60 stepeni
-* Radni napon: 4,8 V (~5 V)
-* Širina mrtve zone: 10 μs
-* Temperaturni opseg: 0 ºC – 55 ºC
-
-<img src="https://github.com/user-attachments/assets/32b3b9d1-1d0a-47be-8a5f-534423e76602" alt="Opis slike" width="350" />
-
 ### Pinovi:
 * Crvena - VCC (5V)
 * Smedja - GROUND
 * Zuta - PWM signal
-
-
-
-### Osnovne informacije
- * Modulacija: analogna
- * Moment: 4,8 V: 25,0 oz-in (1,80 kg-cm)
- * Brzina: 4.8V: 0.10 sec/60°
- * Težina: 0,32 oz (9,0 g)
- * Dimenzije:
-   - Dužina: 0,91 in (23,1 mm)
-   - Širina: 0,48 in (12,2 mm)
-   - Visina: 1,14 in (29,0 mm)
-
-*  Tip motora: 3-polni
-*  Vrsta zupčanika: Plastika
-*  Rotacija/Podrška: Čahura
 
 [Dokumentacija za Micro servo 9g SG90](https://www.friendlywire.com/projects/ne555-servo-safe/SG90-datasheet.pdf)
 
