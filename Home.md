@@ -1,1 +1,1 @@
-Welcome to the ColorSorter_A wiki! ,,
+Welcome to the ColorSorter_A wiki!
