@@ -8,7 +8,7 @@ Donji dio je iskorišten za ground plane, tj. uzemljenje svih komponenata smo vr
 
 ![izrutirana sema2](https://github.com/user-attachments/assets/15ddcaac-a7d7-4dc5-addf-1767dd4d5f16)
 
-A sam izgled naše stampane ploče dobili smo upotrebom alata 3D Viewer, što je potvrđeno narednim slikama:
+A sam izgled naše stampane ploče dobili smo upotrebom alata 3D Viewer, što je potvrđeno narednom slikom:
 
 
 ![stampana ploca5](https://github.com/user-attachments/assets/9c2b41f8-ae7a-4e33-a8f2-eb12c3688e39)
